@@ -16,7 +16,7 @@ git push --set-upstream origin my-new-feature-branch
 
 # Try to keep a linear git history on master
  * merge commits to master should be avoided. Rebase your feature branches before pushing them to master and remember that you *must* re-test a rebased branch before pushing.
- * some branches take long to develop. Rebase them occasionally to let them "grow out of the current master".
+ * some branches take long to develop. Rebase them occasionally to avoid letting them "grow out of the current master".
 
 ```
 git checkout mybranch
@@ -29,7 +29,7 @@ git push -f origin HEAD:mybranch
 
  * you should always close all applications (such QtCreator) before starting a rebase, otherwise directory permission conflicts and incomplete disc synchronisation issues are *very likely* to occur. This also holds true when committing.
  * if you need to merge some fixes from a maintenance branch to master, it is better to cherry pick the patches instead of merging.
- * be aware that files managed by some applications (XML and the like, config, JSON, ...) can be *very* tricky to merge/rebase due to their "pseudo-binary" nature. It is exceptional that such applications provide features to perform merging. Sometimes the only solution to merging/rebasing is to manually perform the three-way merge by opening all required instances of the objects in separate instances of the editor application, and carefully reapply and recombine all edit actions. This is a far from trivial process that is likely to produce bugs.
+ * be aware that files managed by some applications (XML and the like, config, JSON, ...) can be *very* tricky to merge/rebase due to their "pseudo-binary" nature. It is exceptional that such applications provide features to perform merging. Sometimes the only solution to merging/rebasing is to manually perform the three-way merge by opening all required instances of the objects in separate instances of the editor application, and carefully reapply and recombine all edit actions. This is a far from trivial process and is likely to produce bugs.
 
 # Various tips and tricks
 
@@ -50,7 +50,7 @@ git stash
 git stash branch my_little_changes_which_need_more_thoughts
 ```
 
-This also switches to the new branch. To continue in the master branch (just to compile it cleanly), commit these changes and `git checkout master` again. You will also see the new branch listed via `git branch`.
+This also switches to the new branch. To continue in the master branch (just to compile it cleanly), commit these changes and `git switch master` again. You will also see the new branch listed via `git branch`.
 
 ## Friendlier remote names
 
@@ -82,7 +82,8 @@ Note: `upstream` is also a good suggestion to replace `origin`.
 ## Manage branch names
 
 You will soon discover that you will be submerged by local as well as remote branches.
-Git offers a powerful feature to manage this namespace, by allowing to move branch names (as well as remotes) into subdirectories 
+Git offers a powerful feature to manage this namespace, by allowing to use slashes to name branch names (as well as tags and remotes) similar to path names.
+
 
 Here is an example.
 
@@ -129,21 +130,21 @@ git branch
   vendor/etwright/almagest
 ...
 ```
-This approach allows you to keep a high level overview by grouping branches that logically belong together (eg contributor branchess, main branches such as `master` and `release`, tests, maintenance branches, vendor branches, etc). This also applies to names of remotes and tags.
+This approach allows you to keep a high level overview by grouping branches that logically belong together (eg contributor branches, main branches such as `master` and `release`, tests, maintenance branches, vendor branches, etc). This also applies to names of remotes and tags.
 
 Such approaches will prevent a explosion of names in the namespaces of remotes, branches and tags.
 
-In some Git clients (such as e.g. SourceTree), using subdirectories in names will produce a nice tree of remotes, branches and tags. 
+In some Git clients (such as e.g. SourceTree), using subdirectories in names will produce a nice tree of remotes, branches and tags.
 
-Note: Git implements this tree by physically using subdirectories; this means that you cannot create objects (names of remotes, branches, tags) that exist as a directory. Take a look at `.git/` to discover this.
+Note: Git implements this tree by physically using subdirectories; this means that you cannot create objects (names of remotes, branches, tags) that exist as a directory. Take a look at `.git/` to discover this "file format". In [Git 2.45](https://github.com/git/git/blob/master/Documentation/git-refs.adoc) the new "reftable" format has made this a non-issue, and in [Git 2.56](https://github.com/git/git/blob/master/Documentation/git-refs.adoc) there is the [`git refs migrate`](https://github.com/git/git/blob/master/Documentation/git-refs.adoc) command to deal with this issue.
 
 
 ## Clean up!
 
-From time to time, perform some cleanup, get rid of old branches, etc: 
+From time to time, perform some cleanup, get rid of old branches, etc:
 
 ```
 git fetch --prune --prune-tags --verbose
 git prune --verbose
-git gc 	
+git gc
 ```

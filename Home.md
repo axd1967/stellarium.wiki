@@ -1,9 +1,9 @@
 # Welcome
 
-Welcome to the Stellarium wiki, a knowledge website about Stellarium, the free planetarium for your computer. 
+Welcome to the Stellarium wiki, a knowledge website about Stellarium, the free planetarium for your computer.
 
 ## Work In Progress
-The stellarium wiki is in migration from our old [mediawiki server](https://web.archive.org/web/20180120200413/http://stellarium.sourceforge.net/wiki/index.php/Main_Page) to this new github wiki. We are slowly migrating content here, but keep in mind that most of the old content needs to be updated before migrating.
+The stellarium wiki is in migration from our old [mediawiki server](https://web.archive.org/web/20180120200413/http://stellarium.sourceforge.net/wiki/index.php/Main_Page) to this new GitHub wiki. We are slowly migrating content here, but keep in mind that most of the old content needs to be updated before migrating.
 
 ## Getting started
 
@@ -27,14 +27,15 @@ TODO: this is already part of the User Guide, need to add proper links once we h
  * [[Release Schedule]]
 
 ### developers mailing list
-Follow what's going on by reading our [developers mailing list](https://groups.google.com/group/stellarium)
+Follow what's going on by reading our [developers mailing list](https://groups.google.com/group/stellarium).
 
 ## Help us
 
 ### Translation
 We are using Transifex: https://www.transifex.com/stellarium/stellarium/dashboard/
 
-There you can 
+There you can
+
  * Translate Stellarium in your language
  * Translate the homepage in your language
 
@@ -44,7 +45,7 @@ There you can
 
 ### Specific things you can do
 
- * See the Issues list. If you feel you can solve one, please do so and send us a pull request. Most welcome are "Good First Issues" and those that we have flagged "Help needed". 
+ * See the [Issues list](https://github.com/Stellarium/stellarium/issues). If you feel you can solve one, please do so and send us a pull request. Most welcome are ["Good First Issues"](TODO) and those that we have flagged ["Help wanted"](https://github.com/Stellarium/stellarium/issues?q=is%3Aissue+state%3Aopen+label%3A%22help+wanted%22).
 
 ## Advanced topics
 

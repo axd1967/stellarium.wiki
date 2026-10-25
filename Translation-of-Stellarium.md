@@ -2,21 +2,23 @@ If you speak a non-English language, please consider contributing to the develop
 
 ## How to
 From version 0.8.0, Stellarium fully supports translation into other languages. There are two methods to do translations:
-1. Using the [Transifex website](https://www.transifex.com/stellarium/stellarium/). **This is the recommended and preferred method**.
+
+1. Using the [Transifex website](https://app.transifex.com/stellarium/). **This is the recommended and preferred method**.
+
    1. Register for a Transifex account and/or log in.
-   2. Translations are split into follow groups: 
-      - _stellarium_ (for the main program text), 
-      - _stellarium-sky_ (for common stuff of the sky cultures), 
-      - _stellarium-skycultures_ (for the sky cultures stuff), 
-      - _stellarium-skycultures-descriptions_ (for the description of sky cultures), 
-      - _stellarium-planetary-features_ (for the nomenclature of planetary features), 
-      - _stellarium-remotecontrol_ (for the web interface of Remote Control plugin), 
-      - _stellarium-scripts_ (for the scipts), 
-      - _stellarium-landscapes-descriptions_ (for the description of landscapes), 
-      - _stellarium-scenery3d-descriptions_ (for the description of 3D sceneries), 
-      - _stellarium-desktop_ (required for UNIX-like operating system), 
-      - _stellarium-metainfo_ (required for UNIX-like operating system), and 
-      - _stellarium-github-io_ (for stellarium.org website). 
+   2. Translations are split into following groups:
+      - _stellarium_ (for the main program text),
+      - _stellarium-sky_ (for common stuff of the sky cultures),
+      - _stellarium-skycultures_ (for the sky cultures stuff),
+      - _stellarium-skycultures-descriptions_ (for the description of sky cultures),
+      - _stellarium-planetary-features_ (for the nomenclature of planetary features),
+      - _stellarium-remotecontrol_ (for the web interface of Remote Control plugin),
+      - _stellarium-scripts_ (for the scripts),
+      - _stellarium-landscapes-descriptions_ (for the description of landscapes),
+      - _stellarium-scenery3d-descriptions_ (for the description of 3D sceneries),
+      - _stellarium-desktop_ (required for UNIX-like operating system),
+      - _stellarium-metainfo_ (required for UNIX-like operating system), and
+      - _stellarium-github-io_ (for stellarium.org website).
       From the main Stellarium translation page, choose one of languages, select one of these categories, selecting the appropriate link.
    3. You will see a list of many languages with the translation status... If a language you speak is not complete, select it from the list.
    4. Start translating. That's all.  :-)
@@ -27,7 +29,7 @@ From version 0.8.0, Stellarium fully supports translation into other languages. 
 
 
 ## Any questions?
-If you have any questions, such as the proper context or meaning of a string, feel free to ask it at the [Stellarium mailing list (forum)](https://groups.google.com/forum/#!forum/stellarium) at Stellarium's project page. 
+If you have any questions, such as the proper context or meaning of a string, feel free to ask it at the [Stellarium mailing list (forum)](https://groups.google.com/forum/#!forum/stellarium) at Stellarium's project page.
 
 ## Further reading
-[Transifex documentation](http://docs.transifex.com/)
+[Transifex help](http://help.transifex.com/)
