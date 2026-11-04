@@ -84,7 +84,6 @@ Note: `upstream` is also a good suggestion to replace `origin`.
 You will soon discover that you will be submerged by local as well as remote branches.
 Git offers a powerful feature to manage this namespace, by allowing to use slashes to name branch names (as well as tags and remotes) similar to path names.
 
-
 Here is an example.
 
 ```

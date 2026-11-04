@@ -11,6 +11,10 @@ git clone -o myGithubRepo <your url>
 git remote add upstream https://github.com/Stellarium/stellarium.git
 ```
 
++ Set up correct line ending
++ remember whitespace issues
++ consider enabling the pre-commit hook
+
 ## Git workflow
 Initially, make sure you are in the master branch and that it is in sync with upstream/master:
 
